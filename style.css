@@ -1,0 +1,40 @@
+body{
+	background-color: #C5D89D ;
+	font-size: 20px;
+	line-height: 1;
+	margin: 10px;
+	padding: 10px;
+}
+
+img{
+	width:110px;
+	height: 140px;
+}
+
+.text-medium-size {
+	font-size: 20px;
+}
+
+h1, h4 {
+	color: #16476A;
+}
+
+h1, h3, h4 {
+	font-family: "Fjalla One", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+h3{
+	color: #4B9DA9;
+}
+
+.LinkedIn{
+width:30px;
+height: 30px;
+}
+
+.Instagram{
+width:30px;
+height: 30px;
+}
